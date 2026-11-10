@@ -30,97 +30,98 @@
     "WT8",
     "WT9"
   ],
+  "ordering_description": "by subjective human relevance to identifying a person (core demographics, location, income, family, origin, occupation and education first; housing, commuting and administrative fields last); ties broken by weighted Shannon entropy",
   "importance_order": [
     "AGEGRP",
-    "BUILT",
-    "EFDECILE",
-    "ROOM",
-    "SSGRAD",
-    "HDGREE",
-    "CIP2021",
-    "WRKACT",
-    "NAICS",
-    "NOC21",
-    "PR5",
-    "CFSTAT",
-    "ETHDER",
-    "PR1",
-    "HRSWRK",
+    "GENDER",
+    "MARSTH",
     "PR",
-    "LFACT",
-    "LOCSTUD",
-    "RELIG",
-    "WKSWRK",
-    "BEDRM",
-    "POWST",
-    "PWPR",
-    "MOB5",
+    "EFDECILE",
+    "CFSTAT",
     "CFSTRUCT",
     "CMA",
-    "LSTWRK",
-    "POBPAR2",
-    "MARSTH",
-    "PWLEAVE",
-    "NOL",
-    "JOBPERM",
-    "PWDUR",
-    "GENSTAT",
-    "DIST",
-    "POBPAR1",
-    "AGEIMM",
-    "MTNNO",
-    "LOC_ST_RES",
-    "COW",
-    "YRIM",
-    "PRESMORTG",
-    "ATTSCH",
-    "CF_RP",
-    "POB",
-    "EF_RP",
-    "LWMOSTFR",
-    "LWMOSTEN",
-    "FPTWK",
-    "MODE",
-    "DTYPE",
-    "KOL",
-    "HHMAINP",
-    "HLMOSTNO",
-    "CITOTH",
-    "CITIZEN",
-    "LWREGEN",
-    "REPAIR",
-    "GENDER",
-    "LWREGFR",
-    "LWMOSTNO",
-    "LWREGNO",
-    "IMMSTAT",
-    "PWOCC",
-    "SUBSIDY",
     "VISMIN",
+    "ETHDER",
+    "RELIG",
+    "IMMSTAT",
+    "NOC21",
+    "ABOID",
+    "HDGREE",
+    "POB",
+    "CITIZEN",
+    "NAICS",
+    "LFACT",
+    "CIP2021",
+    "GENSTAT",
     "FOL",
+    "KOL",
+    "REGIND",
+    "BFNMEMB",
+    "AGEIMM",
+    "YRIM",
+    "COW",
+    "CITOTH",
+    "POBPAR1",
+    "POBPAR2",
+    "SSGRAD",
+    "ATTSCH",
+    "PR5",
+    "MTNNO",
     "MTNEN",
-    "PRIHM",
-    "HLMOSTEN",
-    "MOB1",
-    "LI_ELIG_OML_U18",
-    "TENUR",
     "MTNFR",
-    "HLMOSTFR",
-    "STIR_GRP",
-    "HCORENEED_IND",
-    "LOLIMB",
-    "CONDO",
+    "PR1",
+    "NOL",
+    "WRKACT",
+    "MOB5",
+    "MOB1",
+    "HRSWRK",
+    "WKSWRK",
+    "FPTWK",
+    "JOBPERM",
+    "LOCSTUD",
+    "LSTWRK",
+    "LOC_ST_RES",
     "LOLIMA",
-    "NOS",
+    "LOLIMB",
+    "LICO_AT",
     "LICO_BT",
     "LOMBM_2018",
+    "STIR_GRP",
+    "HCORENEED_IND",
+    "POWST",
+    "PWPR",
+    "MODE",
+    "DIST",
+    "PWDUR",
+    "PWLEAVE",
+    "PWOCC",
+    "HLMOSTNO",
+    "HLMOSTEN",
+    "HLMOSTFR",
+    "LWMOSTFR",
+    "LWMOSTEN",
+    "LWMOSTNO",
     "HLREGNO",
-    "ABOID",
     "HLREGEN",
-    "LICO_AT",
-    "REGIND",
     "HLREGFR",
-    "BFNMEMB"
+    "LWREGEN",
+    "LWREGFR",
+    "LWREGNO",
+    "LI_ELIG_OML_U18",
+    "DTYPE",
+    "TENUR",
+    "BUILT",
+    "ROOM",
+    "BEDRM",
+    "PRESMORTG",
+    "REPAIR",
+    "SUBSIDY",
+    "CONDO",
+    "NOS",
+    "HHMAINP",
+    "PRIHM",
+    "CF_RP",
+    "EF_RP"
   ],
   "fields": {
     "ABOID": {
@@ -145,8 +146,9 @@
       "cardinality": 6,
       "entropy_bits": 0.3522,
       "max_entropy_bits": 2.585,
-      "importance": 0.3522,
-      "importance_rank": 85
+      "relevance": 74,
+      "importance": 74,
+      "importance_rank": 14
     },
     "AGEGRP": {
       "name": "AGEGRP",
@@ -178,7 +180,8 @@
       "cardinality": 14,
       "entropy_bits": 3.733,
       "max_entropy_bits": 3.8074,
-      "importance": 3.733,
+      "relevance": 100,
+      "importance": 100,
       "importance_rank": 1
     },
     "AGEIMM": {
@@ -211,8 +214,9 @@
       "cardinality": 14,
       "entropy_bits": 1.6268,
       "max_entropy_bits": 3.8074,
-      "importance": 1.6268,
-      "importance_rank": 37
+      "relevance": 56,
+      "importance": 56,
+      "importance_rank": 26
     },
     "ATTSCH": {
       "name": "ATTSCH",
@@ -234,8 +238,9 @@
       "cardinality": 4,
       "entropy_bits": 1.472,
       "max_entropy_bits": 2.0,
-      "importance": 1.472,
-      "importance_rank": 43
+      "relevance": 46,
+      "importance": 46,
+      "importance_rank": 33
     },
     "BEDRM": {
       "name": "BEDRM",
@@ -260,8 +265,9 @@
       "cardinality": 7,
       "entropy_bits": 2.1894,
       "max_entropy_bits": 2.8074,
-      "importance": 2.1894,
-      "importance_rank": 21
+      "relevance": 6,
+      "importance": 6,
+      "importance_rank": 81
     },
     "BFNMEMB": {
       "name": "BFNMEMB",
@@ -281,8 +287,9 @@
       "cardinality": 2,
       "entropy_bits": 0.1485,
       "max_entropy_bits": 1.0,
-      "importance": 0.1485,
-      "importance_rank": 90
+      "relevance": 58,
+      "importance": 58,
+      "importance_rank": 25
     },
     "BUILT": {
       "name": "BUILT",
@@ -312,8 +319,9 @@
       "cardinality": 12,
       "entropy_bits": 3.3997,
       "max_entropy_bits": 3.585,
-      "importance": 3.3997,
-      "importance_rank": 2
+      "relevance": 6,
+      "importance": 6,
+      "importance_rank": 79
     },
     "CF_RP": {
       "name": "CF_RP",
@@ -334,8 +342,9 @@
       "cardinality": 3,
       "entropy_bits": 1.4562,
       "max_entropy_bits": 1.585,
-      "importance": 1.4562,
-      "importance_rank": 44
+      "relevance": 3,
+      "importance": 3,
+      "importance_rank": 89
     },
     "CFSTAT": {
       "name": "CFSTAT",
@@ -362,8 +371,9 @@
       "cardinality": 9,
       "entropy_bits": 2.695,
       "max_entropy_bits": 3.1699,
-      "importance": 2.695,
-      "importance_rank": 12
+      "relevance": 86,
+      "importance": 86,
+      "importance_rank": 6
     },
     "CFSTRUCT": {
       "name": "CFSTRUCT",
@@ -386,8 +396,9 @@
       "cardinality": 5,
       "entropy_bits": 1.9077,
       "max_entropy_bits": 2.3219,
-      "importance": 1.9077,
-      "importance_rank": 25
+      "relevance": 85,
+      "importance": 85,
+      "importance_rank": 7
     },
     "CIP2021": {
       "name": "CIP2021",
@@ -420,8 +431,9 @@
       "cardinality": 14,
       "entropy_bits": 3.0605,
       "max_entropy_bits": 3.8074,
-      "importance": 3.0605,
-      "importance_rank": 7
+      "relevance": 65,
+      "importance": 65,
+      "importance_rank": 20
     },
     "CITIZEN": {
       "name": "CITIZEN",
@@ -443,8 +455,9 @@
       "cardinality": 4,
       "entropy_bits": 1.1775,
       "max_entropy_bits": 2.0,
-      "importance": 1.1775,
-      "importance_rank": 56
+      "relevance": 70,
+      "importance": 70,
+      "importance_rank": 17
     },
     "CITOTH": {
       "name": "CITOTH",
@@ -468,8 +481,9 @@
       "cardinality": 6,
       "entropy_bits": 1.1956,
       "max_entropy_bits": 2.585,
-      "importance": 1.1956,
-      "importance_rank": 55
+      "relevance": 52,
+      "importance": 52,
+      "importance_rank": 29
     },
     "CMA": {
       "name": "CMA",
@@ -493,8 +507,9 @@
       "cardinality": 6,
       "entropy_bits": 1.8987,
       "max_entropy_bits": 2.585,
-      "importance": 1.8987,
-      "importance_rank": 26
+      "relevance": 84,
+      "importance": 84,
+      "importance_rank": 8
     },
     "CONDO": {
       "name": "CONDO",
@@ -515,8 +530,9 @@
       "cardinality": 3,
       "entropy_bits": 0.534,
       "max_entropy_bits": 1.585,
-      "importance": 0.534,
-      "importance_rank": 79
+      "relevance": 5,
+      "importance": 5,
+      "importance_rank": 85
     },
     "COW": {
       "name": "COW",
@@ -540,8 +556,9 @@
       "cardinality": 6,
       "entropy_bits": 1.5585,
       "max_entropy_bits": 2.585,
-      "importance": 1.5585,
-      "importance_rank": 40
+      "relevance": 54,
+      "importance": 54,
+      "importance_rank": 28
     },
     "DIST": {
       "name": "DIST",
@@ -568,8 +585,9 @@
       "cardinality": 9,
       "entropy_bits": 1.719,
       "max_entropy_bits": 3.1699,
-      "importance": 1.719,
-      "importance_rank": 35
+      "relevance": 15,
+      "importance": 15,
+      "importance_rank": 60
     },
     "DTYPE": {
       "name": "DTYPE",
@@ -591,8 +609,9 @@
       "cardinality": 4,
       "entropy_bits": 1.3597,
       "max_entropy_bits": 2.0,
-      "importance": 1.3597,
-      "importance_rank": 51
+      "relevance": 7,
+      "importance": 7,
+      "importance_rank": 77
     },
     "EF_RP": {
       "name": "EF_RP",
@@ -613,8 +632,9 @@
       "cardinality": 3,
       "entropy_bits": 1.4109,
       "max_entropy_bits": 1.585,
-      "importance": 1.4109,
-      "importance_rank": 46
+      "relevance": 3,
+      "importance": 3,
+      "importance_rank": 90
     },
     "EFDECILE": {
       "name": "EFDECILE",
@@ -643,8 +663,9 @@
       "cardinality": 11,
       "entropy_bits": 3.3238,
       "max_entropy_bits": 3.4594,
-      "importance": 3.3238,
-      "importance_rank": 3
+      "relevance": 88,
+      "importance": 88,
+      "importance_rank": 5
     },
     "ETHDER": {
       "name": "ETHDER",
@@ -671,8 +692,9 @@
       "cardinality": 9,
       "entropy_bits": 2.6836,
       "max_entropy_bits": 3.1699,
-      "importance": 2.6836,
-      "importance_rank": 13
+      "relevance": 80,
+      "importance": 80,
+      "importance_rank": 10
     },
     "FOL": {
       "name": "FOL",
@@ -695,8 +717,9 @@
       "cardinality": 5,
       "entropy_bits": 0.9837,
       "max_entropy_bits": 2.3219,
-      "importance": 0.9837,
-      "importance_rank": 67
+      "relevance": 62,
+      "importance": 62,
+      "importance_rank": 22
     },
     "FPTWK": {
       "name": "FPTWK",
@@ -717,8 +740,9 @@
       "cardinality": 3,
       "entropy_bits": 1.3949,
       "max_entropy_bits": 1.585,
-      "importance": 1.3949,
-      "importance_rank": 49
+      "relevance": 32,
+      "importance": 32,
+      "importance_rank": 45
     },
     "GENDER": {
       "name": "GENDER",
@@ -739,8 +763,9 @@
       "cardinality": 3,
       "entropy_bits": 1.124,
       "max_entropy_bits": 1.585,
-      "importance": 1.124,
-      "importance_rank": 59
+      "relevance": 98,
+      "importance": 98,
+      "importance_rank": 2
     },
     "GENSTAT": {
       "name": "GENSTAT",
@@ -763,8 +788,9 @@
       "cardinality": 5,
       "entropy_bits": 1.7636,
       "max_entropy_bits": 2.3219,
-      "importance": 1.7636,
-      "importance_rank": 34
+      "relevance": 64,
+      "importance": 64,
+      "importance_rank": 21
     },
     "HCORENEED_IND": {
       "name": "HCORENEED_IND",
@@ -785,8 +811,9 @@
       "cardinality": 3,
       "entropy_bits": 0.6073,
       "max_entropy_bits": 1.585,
-      "importance": 0.6073,
-      "importance_rank": 77
+      "relevance": 19,
+      "importance": 19,
+      "importance_rank": 56
     },
     "HDGREE": {
       "name": "HDGREE",
@@ -814,8 +841,9 @@
       "cardinality": 10,
       "entropy_bits": 3.0677,
       "max_entropy_bits": 3.3219,
-      "importance": 3.0677,
-      "importance_rank": 6
+      "relevance": 73,
+      "importance": 73,
+      "importance_rank": 15
     },
     "HHMAINP": {
       "name": "HHMAINP",
@@ -836,8 +864,9 @@
       "cardinality": 3,
       "entropy_bits": 1.2946,
       "max_entropy_bits": 1.585,
-      "importance": 1.2946,
-      "importance_rank": 53
+      "relevance": 4,
+      "importance": 4,
+      "importance_rank": 87
     },
     "HLMOSTEN": {
       "name": "HLMOSTEN",
@@ -857,8 +886,9 @@
       "cardinality": 2,
       "entropy_bits": 0.9071,
       "max_entropy_bits": 1.0,
-      "importance": 0.9071,
-      "importance_rank": 70
+      "relevance": 10,
+      "importance": 10,
+      "importance_rank": 65
     },
     "HLMOSTFR": {
       "name": "HLMOSTFR",
@@ -878,8 +908,9 @@
       "cardinality": 2,
       "entropy_bits": 0.7275,
       "max_entropy_bits": 1.0,
-      "importance": 0.7275,
-      "importance_rank": 75
+      "relevance": 10,
+      "importance": 10,
+      "importance_rank": 66
     },
     "HLMOSTNO": {
       "name": "HLMOSTNO",
@@ -908,8 +939,9 @@
       "cardinality": 11,
       "entropy_bits": 1.2918,
       "max_entropy_bits": 3.4594,
-      "importance": 1.2918,
-      "importance_rank": 54
+      "relevance": 11,
+      "importance": 11,
+      "importance_rank": 64
     },
     "HLREGEN": {
       "name": "HLREGEN",
@@ -929,8 +961,9 @@
       "cardinality": 2,
       "entropy_bits": 0.3427,
       "max_entropy_bits": 1.0,
-      "importance": 0.3427,
-      "importance_rank": 86
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 71
     },
     "HLREGFR": {
       "name": "HLREGFR",
@@ -950,8 +983,9 @@
       "cardinality": 2,
       "entropy_bits": 0.1529,
       "max_entropy_bits": 1.0,
-      "importance": 0.1529,
-      "importance_rank": 89
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 72
     },
     "HLREGNO": {
       "name": "HLREGNO",
@@ -971,8 +1005,9 @@
       "cardinality": 2,
       "entropy_bits": 0.3957,
       "max_entropy_bits": 1.0,
-      "importance": 0.3957,
-      "importance_rank": 84
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 70
     },
     "HRSWRK": {
       "name": "HRSWRK",
@@ -1002,8 +1037,9 @@
       "cardinality": 12,
       "entropy_bits": 2.6086,
       "max_entropy_bits": 3.585,
-      "importance": 2.6086,
-      "importance_rank": 15
+      "relevance": 34,
+      "importance": 34,
+      "importance_rank": 43
     },
     "IMMSTAT": {
       "name": "IMMSTAT",
@@ -1025,8 +1061,9 @@
       "cardinality": 4,
       "entropy_bits": 1.0667,
       "max_entropy_bits": 2.0,
-      "importance": 1.0667,
-      "importance_rank": 63
+      "relevance": 76,
+      "importance": 76,
+      "importance_rank": 12
     },
     "JOBPERM": {
       "name": "JOBPERM",
@@ -1049,8 +1086,9 @@
       "cardinality": 5,
       "entropy_bits": 1.8105,
       "max_entropy_bits": 2.3219,
-      "importance": 1.8105,
-      "importance_rank": 32
+      "relevance": 31,
+      "importance": 31,
+      "importance_rank": 46
     },
     "KOL": {
       "name": "KOL",
@@ -1073,8 +1111,9 @@
       "cardinality": 5,
       "entropy_bits": 1.3523,
       "max_entropy_bits": 2.3219,
-      "importance": 1.3523,
-      "importance_rank": 52
+      "relevance": 60,
+      "importance": 60,
+      "importance_rank": 23
     },
     "LFACT": {
       "name": "LFACT",
@@ -1107,8 +1146,9 @@
       "cardinality": 15,
       "entropy_bits": 2.4303,
       "max_entropy_bits": 3.9069,
-      "importance": 2.4303,
-      "importance_rank": 17
+      "relevance": 66,
+      "importance": 66,
+      "importance_rank": 19
     },
     "LI_ELIG_OML_U18": {
       "name": "LI_ELIG_OML_U18",
@@ -1129,8 +1169,9 @@
       "cardinality": 3,
       "entropy_bits": 0.8681,
       "max_entropy_bits": 1.585,
-      "importance": 0.8681,
-      "importance_rank": 72
+      "relevance": 8,
+      "importance": 8,
+      "importance_rank": 76
     },
     "LICO_AT": {
       "name": "LICO_AT",
@@ -1152,8 +1193,9 @@
       "cardinality": 4,
       "entropy_bits": 0.3291,
       "max_entropy_bits": 2.0,
-      "importance": 0.3291,
-      "importance_rank": 87
+      "relevance": 24,
+      "importance": 24,
+      "importance_rank": 52
     },
     "LICO_BT": {
       "name": "LICO_BT",
@@ -1175,8 +1217,9 @@
       "cardinality": 4,
       "entropy_bits": 0.4263,
       "max_entropy_bits": 2.0,
-      "importance": 0.4263,
-      "importance_rank": 82
+      "relevance": 23,
+      "importance": 23,
+      "importance_rank": 53
     },
     "LOC_ST_RES": {
       "name": "LOC_ST_RES",
@@ -1199,8 +1242,9 @@
       "cardinality": 5,
       "entropy_bits": 1.6127,
       "max_entropy_bits": 2.3219,
-      "importance": 1.6127,
-      "importance_rank": 39
+      "relevance": 28,
+      "importance": 28,
+      "importance_rank": 49
     },
     "LOCSTUD": {
       "name": "LOCSTUD",
@@ -1232,8 +1276,9 @@
       "cardinality": 14,
       "entropy_bits": 2.4188,
       "max_entropy_bits": 3.8074,
-      "importance": 2.4188,
-      "importance_rank": 18
+      "relevance": 30,
+      "importance": 30,
+      "importance_rank": 47
     },
     "LOLIMA": {
       "name": "LOLIMA",
@@ -1254,8 +1299,9 @@
       "cardinality": 3,
       "entropy_bits": 0.5049,
       "max_entropy_bits": 1.585,
-      "importance": 0.5049,
-      "importance_rank": 80
+      "relevance": 26,
+      "importance": 26,
+      "importance_rank": 50
     },
     "LOLIMB": {
       "name": "LOLIMB",
@@ -1276,8 +1322,9 @@
       "cardinality": 3,
       "entropy_bits": 0.592,
       "max_entropy_bits": 1.585,
-      "importance": 0.592,
-      "importance_rank": 78
+      "relevance": 25,
+      "importance": 25,
+      "importance_rank": 51
     },
     "LOMBM_2018": {
       "name": "LOMBM_2018",
@@ -1298,8 +1345,9 @@
       "cardinality": 3,
       "entropy_bits": 0.4173,
       "max_entropy_bits": 1.585,
-      "importance": 0.4173,
-      "importance_rank": 83
+      "relevance": 22,
+      "importance": 22,
+      "importance_rank": 54
     },
     "LSTWRK": {
       "name": "LSTWRK",
@@ -1322,8 +1370,9 @@
       "cardinality": 5,
       "entropy_bits": 1.8824,
       "max_entropy_bits": 2.3219,
-      "importance": 1.8824,
-      "importance_rank": 27
+      "relevance": 29,
+      "importance": 29,
+      "importance_rank": 48
     },
     "LWMOSTEN": {
       "name": "LWMOSTEN",
@@ -1344,8 +1393,9 @@
       "cardinality": 3,
       "entropy_bits": 1.4066,
       "max_entropy_bits": 1.585,
-      "importance": 1.4066,
-      "importance_rank": 48
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 68
     },
     "LWMOSTFR": {
       "name": "LWMOSTFR",
@@ -1366,8 +1416,9 @@
       "cardinality": 3,
       "entropy_bits": 1.4071,
       "max_entropy_bits": 1.585,
-      "importance": 1.4071,
-      "importance_rank": 47
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 67
     },
     "LWMOSTNO": {
       "name": "LWMOSTNO",
@@ -1388,8 +1439,9 @@
       "cardinality": 3,
       "entropy_bits": 1.0739,
       "max_entropy_bits": 1.585,
-      "importance": 1.0739,
-      "importance_rank": 61
+      "relevance": 9,
+      "importance": 9,
+      "importance_rank": 69
     },
     "LWREGEN": {
       "name": "LWREGEN",
@@ -1410,8 +1462,9 @@
       "cardinality": 3,
       "entropy_bits": 1.1379,
       "max_entropy_bits": 1.585,
-      "importance": 1.1379,
-      "importance_rank": 57
+      "relevance": 8,
+      "importance": 8,
+      "importance_rank": 73
     },
     "LWREGFR": {
       "name": "LWREGFR",
@@ -1432,8 +1485,9 @@
       "cardinality": 3,
       "entropy_bits": 1.098,
       "max_entropy_bits": 1.585,
-      "importance": 1.098,
-      "importance_rank": 60
+      "relevance": 8,
+      "importance": 8,
+      "importance_rank": 74
     },
     "LWREGNO": {
       "name": "LWREGNO",
@@ -1454,8 +1508,9 @@
       "cardinality": 3,
       "entropy_bits": 1.0703,
       "max_entropy_bits": 1.585,
-      "importance": 1.0703,
-      "importance_rank": 62
+      "relevance": 8,
+      "importance": 8,
+      "importance_rank": 75
     },
     "MARSTH": {
       "name": "MARSTH",
@@ -1478,8 +1533,9 @@
       "cardinality": 5,
       "entropy_bits": 1.8483,
       "max_entropy_bits": 2.3219,
-      "importance": 1.8483,
-      "importance_rank": 29
+      "relevance": 92,
+      "importance": 92,
+      "importance_rank": 3
     },
     "MOB1": {
       "name": "MOB1",
@@ -1504,8 +1560,9 @@
       "cardinality": 7,
       "entropy_bits": 0.8841,
       "max_entropy_bits": 2.8074,
-      "importance": 0.8841,
-      "importance_rank": 71
+      "relevance": 35,
+      "importance": 35,
+      "importance_rank": 42
     },
     "MOB5": {
       "name": "MOB5",
@@ -1530,8 +1587,9 @@
       "cardinality": 7,
       "entropy_bits": 1.9684,
       "max_entropy_bits": 2.8074,
-      "importance": 1.9684,
-      "importance_rank": 24
+      "relevance": 36,
+      "importance": 36,
+      "importance_rank": 41
     },
     "MODE": {
       "name": "MODE",
@@ -1557,8 +1615,9 @@
       "cardinality": 8,
       "entropy_bits": 1.3893,
       "max_entropy_bits": 3.0,
-      "importance": 1.3893,
-      "importance_rank": 50
+      "relevance": 16,
+      "importance": 16,
+      "importance_rank": 59
     },
     "MTNEN": {
       "name": "MTNEN",
@@ -1578,8 +1637,9 @@
       "cardinality": 2,
       "entropy_bits": 0.9789,
       "max_entropy_bits": 1.0,
-      "importance": 0.9789,
-      "importance_rank": 68
+      "relevance": 43,
+      "importance": 43,
+      "importance_rank": 36
     },
     "MTNFR": {
       "name": "MTNFR",
@@ -1599,8 +1659,9 @@
       "cardinality": 2,
       "entropy_bits": 0.7382,
       "max_entropy_bits": 1.0,
-      "importance": 0.7382,
-      "importance_rank": 74
+      "relevance": 42,
+      "importance": 42,
+      "importance_rank": 37
     },
     "MTNNO": {
       "name": "MTNNO",
@@ -1629,8 +1690,9 @@
       "cardinality": 11,
       "entropy_bits": 1.6174,
       "max_entropy_bits": 3.4594,
-      "importance": 1.6174,
-      "importance_rank": 38
+      "relevance": 44,
+      "importance": 44,
+      "importance_rank": 35
     },
     "NAICS": {
       "name": "NAICS",
@@ -1661,8 +1723,9 @@
       "cardinality": 13,
       "entropy_bits": 2.8978,
       "max_entropy_bits": 3.7004,
-      "importance": 2.8978,
-      "importance_rank": 9
+      "relevance": 68,
+      "importance": 68,
+      "importance_rank": 18
     },
     "NOC21": {
       "name": "NOC21",
@@ -1692,8 +1755,9 @@
       "cardinality": 12,
       "entropy_bits": 2.7205,
       "max_entropy_bits": 3.585,
-      "importance": 2.7205,
-      "importance_rank": 10
+      "relevance": 75,
+      "importance": 75,
+      "importance_rank": 13
     },
     "NOL": {
       "name": "NOL",
@@ -1723,8 +1787,9 @@
       "cardinality": 12,
       "entropy_bits": 1.8185,
       "max_entropy_bits": 3.585,
-      "importance": 1.8185,
-      "importance_rank": 31
+      "relevance": 40,
+      "importance": 40,
+      "importance_rank": 39
     },
     "NOS": {
       "name": "NOS",
@@ -1744,8 +1809,9 @@
       "cardinality": 2,
       "entropy_bits": 0.4553,
       "max_entropy_bits": 1.0,
-      "importance": 0.4553,
-      "importance_rank": 81
+      "relevance": 5,
+      "importance": 5,
+      "importance_rank": 86
     },
     "POB": {
       "name": "POB",
@@ -1769,8 +1835,9 @@
       "cardinality": 6,
       "entropy_bits": 1.4205,
       "max_entropy_bits": 2.585,
-      "importance": 1.4205,
-      "importance_rank": 45
+      "relevance": 72,
+      "importance": 72,
+      "importance_rank": 16
     },
     "POBPAR1": {
       "name": "POBPAR1",
@@ -1794,8 +1861,9 @@
       "cardinality": 6,
       "entropy_bits": 1.6803,
       "max_entropy_bits": 2.585,
-      "importance": 1.6803,
-      "importance_rank": 36
+      "relevance": 50,
+      "importance": 50,
+      "importance_rank": 30
     },
     "POBPAR2": {
       "name": "POBPAR2",
@@ -1819,8 +1887,9 @@
       "cardinality": 6,
       "entropy_bits": 1.8629,
       "max_entropy_bits": 2.585,
-      "importance": 1.8629,
-      "importance_rank": 28
+      "relevance": 49,
+      "importance": 49,
+      "importance_rank": 31
     },
     "POWST": {
       "name": "POWST",
@@ -1847,8 +1916,9 @@
       "cardinality": 9,
       "entropy_bits": 2.1448,
       "max_entropy_bits": 3.1699,
-      "importance": 2.1448,
-      "importance_rank": 22
+      "relevance": 18,
+      "importance": 18,
+      "importance_rank": 57
     },
     "PR": {
       "name": "PR",
@@ -1877,8 +1947,9 @@
       "cardinality": 11,
       "entropy_bits": 2.4913,
       "max_entropy_bits": 3.4594,
-      "importance": 2.4913,
-      "importance_rank": 16
+      "relevance": 90,
+      "importance": 90,
+      "importance_rank": 4
     },
     "PR1": {
       "name": "PR1",
@@ -1908,8 +1979,9 @@
       "cardinality": 12,
       "entropy_bits": 2.627,
       "max_entropy_bits": 3.585,
-      "importance": 2.627,
-      "importance_rank": 14
+      "relevance": 41,
+      "importance": 41,
+      "importance_rank": 38
     },
     "PR5": {
       "name": "PR5",
@@ -1939,8 +2011,9 @@
       "cardinality": 12,
       "entropy_bits": 2.7142,
       "max_entropy_bits": 3.585,
-      "importance": 2.7142,
-      "importance_rank": 11
+      "relevance": 45,
+      "importance": 45,
+      "importance_rank": 34
     },
     "PRESMORTG": {
       "name": "PRESMORTG",
@@ -1962,8 +2035,9 @@
       "cardinality": 4,
       "entropy_bits": 1.5157,
       "max_entropy_bits": 2.0,
-      "importance": 1.5157,
-      "importance_rank": 42
+      "relevance": 5,
+      "importance": 5,
+      "importance_rank": 82
     },
     "PRIHM": {
       "name": "PRIHM",
@@ -1983,8 +2057,9 @@
       "cardinality": 2,
       "entropy_bits": 0.9785,
       "max_entropy_bits": 1.0,
-      "importance": 0.9785,
-      "importance_rank": 69
+      "relevance": 4,
+      "importance": 4,
+      "importance_rank": 88
     },
     "PWDUR": {
       "name": "PWDUR",
@@ -2009,8 +2084,9 @@
       "cardinality": 7,
       "entropy_bits": 1.7918,
       "max_entropy_bits": 2.8074,
-      "importance": 1.7918,
-      "importance_rank": 33
+      "relevance": 14,
+      "importance": 14,
+      "importance_rank": 61
     },
     "PWLEAVE": {
       "name": "PWLEAVE",
@@ -2035,8 +2111,9 @@
       "cardinality": 7,
       "entropy_bits": 1.8277,
       "max_entropy_bits": 2.8074,
-      "importance": 1.8277,
-      "importance_rank": 30
+      "relevance": 13,
+      "importance": 13,
+      "importance_rank": 62
     },
     "PWOCC": {
       "name": "PWOCC",
@@ -2058,8 +2135,9 @@
       "cardinality": 4,
       "entropy_bits": 1.0296,
       "max_entropy_bits": 2.0,
-      "importance": 1.0296,
-      "importance_rank": 64
+      "relevance": 12,
+      "importance": 12,
+      "importance_rank": 63
     },
     "PWPR": {
       "name": "PWPR",
@@ -2090,8 +2168,9 @@
       "cardinality": 13,
       "entropy_bits": 2.1103,
       "max_entropy_bits": 3.7004,
-      "importance": 2.1103,
-      "importance_rank": 23
+      "relevance": 17,
+      "importance": 17,
+      "importance_rank": 58
     },
     "REGIND": {
       "name": "REGIND",
@@ -2111,8 +2190,9 @@
       "cardinality": 2,
       "entropy_bits": 0.155,
       "max_entropy_bits": 1.0,
-      "importance": 0.155,
-      "importance_rank": 88
+      "relevance": 60,
+      "importance": 60,
+      "importance_rank": 24
     },
     "RELIG": {
       "name": "RELIG",
@@ -2140,8 +2220,9 @@
       "cardinality": 10,
       "entropy_bits": 2.3303,
       "max_entropy_bits": 3.3219,
-      "importance": 2.3303,
-      "importance_rank": 19
+      "relevance": 78,
+      "importance": 78,
+      "importance_rank": 11
     },
     "REPAIR": {
       "name": "REPAIR",
@@ -2162,8 +2243,9 @@
       "cardinality": 3,
       "entropy_bits": 1.1264,
       "max_entropy_bits": 1.585,
-      "importance": 1.1264,
-      "importance_rank": 58
+      "relevance": 5,
+      "importance": 5,
+      "importance_rank": 83
     },
     "ROOM": {
       "name": "ROOM",
@@ -2192,8 +2274,9 @@
       "cardinality": 11,
       "entropy_bits": 3.2259,
       "max_entropy_bits": 3.4594,
-      "importance": 3.2259,
-      "importance_rank": 4
+      "relevance": 6,
+      "importance": 6,
+      "importance_rank": 80
     },
     "SSGRAD": {
       "name": "SSGRAD",
@@ -2222,8 +2305,9 @@
       "cardinality": 11,
       "entropy_bits": 3.0698,
       "max_entropy_bits": 3.4594,
-      "importance": 3.0698,
-      "importance_rank": 5
+      "relevance": 48,
+      "importance": 48,
+      "importance_rank": 32
     },
     "STIR_GRP": {
       "name": "STIR_GRP",
@@ -2244,8 +2328,9 @@
       "cardinality": 3,
       "entropy_bits": 0.6985,
       "max_entropy_bits": 1.585,
-      "importance": 0.6985,
-      "importance_rank": 76
+      "relevance": 20,
+      "importance": 20,
+      "importance_rank": 55
     },
     "SUBSIDY": {
       "name": "SUBSIDY",
@@ -2267,8 +2352,9 @@
       "cardinality": 4,
       "entropy_bits": 1.0182,
       "max_entropy_bits": 2.0,
-      "importance": 1.0182,
-      "importance_rank": 65
+      "relevance": 5,
+      "importance": 5,
+      "importance_rank": 84
     },
     "TENUR": {
       "name": "TENUR",
@@ -2289,8 +2375,9 @@
       "cardinality": 3,
       "entropy_bits": 0.8615,
       "max_entropy_bits": 1.585,
-      "importance": 0.8615,
-      "importance_rank": 73
+      "relevance": 7,
+      "importance": 7,
+      "importance_rank": 78
     },
     "VISMIN": {
       "name": "VISMIN",
@@ -2311,8 +2398,9 @@
       "cardinality": 3,
       "entropy_bits": 0.9896,
       "max_entropy_bits": 1.585,
-      "importance": 0.9896,
-      "importance_rank": 66
+      "relevance": 82,
+      "importance": 82,
+      "importance_rank": 9
     },
     "WKSWRK": {
       "name": "WKSWRK",
@@ -2338,8 +2426,9 @@
       "cardinality": 8,
       "entropy_bits": 2.2133,
       "max_entropy_bits": 3.0,
-      "importance": 2.2133,
-      "importance_rank": 20
+      "relevance": 33,
+      "importance": 33,
+      "importance_rank": 44
     },
     "WRKACT": {
       "name": "WRKACT",
@@ -2370,8 +2459,9 @@
       "cardinality": 13,
       "entropy_bits": 2.9038,
       "max_entropy_bits": 3.7004,
-      "importance": 2.9038,
-      "importance_rank": 8
+      "relevance": 38,
+      "importance": 38,
+      "importance_rank": 40
     },
     "YRIM": {
       "name": "YRIM",
@@ -2398,8 +2488,9 @@
       "cardinality": 9,
       "entropy_bits": 1.5226,
       "max_entropy_bits": 3.1699,
-      "importance": 1.5226,
-      "importance_rank": 41
+      "relevance": 55,
+      "importance": 55,
+      "importance_rank": 27
     }
   },
   "continuous_fields": {

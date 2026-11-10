@@ -21,6 +21,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .relevance import ORDERING_DESCRIPTION, relevance_of
+
 ROOT = Path(__file__).resolve().parent.parent
 SPS_FILE = ROOT / "dataverse_files" / "Command Files" / "PUMF2021_Hierarchical_spss_en.sps"
 CSV_FILE = ROOT / "dataverse_files" / "Data" / "data_donnees_2021_hier_v2.csv"
@@ -183,7 +185,8 @@ def main() -> None:
             "cardinality": stats[v]["cardinality"],
             "entropy_bits": stats[v]["entropy_bits"],
             "max_entropy_bits": stats[v]["max_entropy_bits"],
-            "importance": stats[v]["entropy_bits"],
+            "relevance": relevance_of(v),
+            "importance": relevance_of(v),
         }
 
     continuous_fields: dict[str, dict] = {}
@@ -199,10 +202,12 @@ def main() -> None:
             "note": "Continuous value in the microdata; not exposed as a quasi-identifier.",
         }
 
-    # Importance ordering: most identifying first. Primary = entropy, then cardinality.
+    # Ordering: most *personally relevant* first (subjective relevance map),
+    # ties broken by weighted entropy then cardinality.
     order = sorted(
         fields,
-        key=lambda f: (fields[f]["entropy_bits"], fields[f]["cardinality"]),
+        key=lambda f: (fields[f]["relevance"], fields[f]["entropy_bits"],
+                       fields[f]["cardinality"]),
         reverse=True,
     )
     for rank, f in enumerate(order, start=1):
@@ -217,6 +222,7 @@ def main() -> None:
         "weight_field": WEIGHT_FIELD,
         "id_fields": sorted(ID_FIELDS),
         "weight_fields": sorted(WEIGHT_FIELDS),
+        "ordering_description": ORDERING_DESCRIPTION,
         "importance_order": order,
         "fields": fields,
         "continuous_fields": continuous_fields,

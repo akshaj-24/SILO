@@ -46,7 +46,10 @@ def build_documentation(meta: Metadata, n: int | None = None) -> dict:
         "n_records": meta.n_records,
         "total_fields": len(meta.fields),
         "returned_fields": len(fields_doc),
-        "ordering": "most-to-least identifying (weighted Shannon entropy)",
+        "ordering": meta._data.get(
+            "ordering_description",
+            "most-to-least relevant to identifying a person",
+        ),
         "fields": fields_doc,
     }
 

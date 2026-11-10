@@ -181,7 +181,7 @@ async function loadMeta(){
     PROVINCES = p.codes;
     dot.className = 'dot ok';
     document.getElementById('count').textContent =
-      f.total_fields + ' quasi-identifier fields · ordered most → least identifying';
+      f.total_fields + ' quasi-identifier fields · ordered by personal relevance (most → least)';
     renderProvinces();
     render();
   }catch(e){
