@@ -202,11 +202,17 @@ empty (`X = 0`), where a simple leave-one-out cannot localize the culprit.
 ## 8. Field importance & documentation ordering
 
 All documentation (the `/documentation` endpoint, [`docs/FIELDS.md`](docs/FIELDS.md)
-and the webpage) is ordered **most → least identifying**. Importance is the
-**weighted Shannon entropy** of each field's distribution in the PUMF (ties
-broken by category count) — a field that splits the population into many,
-evenly-populated categories carries more identifying information than a lopsided
-binary flag. `GET /documentation?n=K` returns the top `K` fields.
+and the webpage) is ordered **most → least identifying**. The primary order is a
+**subjective human-relevance score** (0–100, defined in
+[`idscore/relevance.py`](idscore/relevance.py)) reflecting how likely an
+attribute is to come up when identifying a real person — core demographics
+(age, gender, marital status), location, income, family makeup, origin,
+occupation and education rank first; technical housing details, commuting
+logistics and administrative flags rank last. Ties are broken by the
+**weighted Shannon entropy** of each field's distribution in the PUMF — a field
+that splits the population into many, evenly-populated categories carries more
+identifying information than a lopsided binary flag.
+`GET /documentation?n=K` returns the top `K` fields.
 
 The system exposes the **90 coded categorical fields** as quasi-identifiers.
 Record identifiers (`HH_ID`, `EF_ID`, `CF_ID`, `PP_ID`), the survey weights
@@ -227,7 +233,21 @@ shelter cost, dwelling value, …) are **excluded** from querying.
 * a **Settings panel + Run button at the bottom of every page** (type,
   population, `k_safe`, `X_cap`, `threshold`, and province filter);
 * a results panel showing the score, PASS/FAIL, group size and — on FAIL — the
-  most-identifiable-field recommendation with the full reduction-path table.
+  most-identifiable-field recommendation with the full reduction-path table;
+* **Fill-example** buttons that load a ready-made query for each group-size
+  band and run it immediately (unweighted sample counts, which reach every band
+  cleanly):
+
+  | Button | Example | X |
+  |---|---|---:|
+  | under 10 | 65–74 man · Alberta · Hindu | ≈8 (FAIL) |
+  | 10–100 | 25–29 woman · BC · married · bachelor's | ≈83 |
+  | 100+ | 25–29 woman · BC · married | ≈290 |
+  | 1000+ | 25–29 woman · BC | ≈1,450 |
+  | 10k+ | 25–29 woman · all Canada | ≈10,682 |
+
+* a **View all fields** button opening a searchable pop-up that lists all 90
+  fields (rank, name, label, categories); clicking one jumps straight to it.
 
 Selections persist across pages, so you can tweak fields anywhere and run.
 
